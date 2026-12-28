@@ -1,0 +1,17 @@
+{
+  "name": "test-noticias",
+  "version": "0.1.0",
+  "description": "Prueba: extrae noticias de páginas web y las guarda sin duplicados",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0"
+  }
+}
